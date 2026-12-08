@@ -122,7 +122,7 @@ Adapt make.bat for windows systems or makefile for linux based systems to use th
 If blender is used in the toolchain, adapt the path in line 8 of the makefile and make.bat to suit your blender path. 
 
 ## Credits and Acknowledgments
-This tool was developed by Ric Dengel and Mihkel Pajusalu within the scope of Ric Denge's PhD and the Comet-Interceptor OPIC projects.
+This tool was developed by Ric Dengel and Mihkel Pajusalu within the scope of Ric Dengel's PhD and the Comet-Interceptor OPIC projects at the Tartu Observatory of the University of Tartu
 
 Ric Dengel's work was co-sponsored through [activity 4000141651](https://activities.esa.int/4000141651) within the European Space Agency OSIP program. 
 Mihkel Pajusalu's work was financed by Estonian Research Council project RVTT7 "[ESA Science Consortium of Estonia](https://www.etis.ee/Portal/Projects/Display/c006f483-41d9-45a7-83d6-4e34ae7d2b68)"
